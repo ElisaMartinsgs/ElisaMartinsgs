@@ -58,7 +58,6 @@ Hoje estou aprofundando programação, engenharia de software e criação de pro
   <a href="https://github.com/ElisaMartinsgs/11-lista-js-1"><img src="./assets/card-lista-js.svg" width="49%" alt="11-lista-js-1"/></a>
 </p>
 
-<p align="center"><sub>▸ HemoStart está no ar: <a href="https://hemostart-rotavital-api.onrender.com/">ver online ↗</a></sub></p>
 
 ---
 
