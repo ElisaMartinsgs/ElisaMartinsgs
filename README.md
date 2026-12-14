@@ -34,7 +34,9 @@ Hoje estou aprofundando programação, engenharia de software e criação de pro
   <img src="./assets/tecnologias.svg" width="100%" alt="HTML5, CSS, JavaScript, Java, Figma, Git, GitHub e VS Code"/>
 </p>
 
-**Linguagens:** `HTML` · `CSS` · `JavaScript` · `Java`  
+**Linguagens:** `HTML` · `CSS` · `JavaScript` · `Java` · `Python`  
+**Back-end:** `Node.js` · `Flask` · `Rotas e HTTP`  
+**IA & LLMs:** `Prompt Engineering` · `RAG` · `Fine-Tuning` · `Chatbots` · `Agentes de IA`  
 **Design:** `Figma` · `UI/UX` · `Prototipagem`  
 **Fundamentos:** `Lógica de Programação` · `Algoritmos` · `Versionamento com Git` · `Resolução de Problemas`
 
