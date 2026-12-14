@@ -31,7 +31,7 @@ Hoje estou aprofundando programação, engenharia de software e criação de pro
 ## ✦ Tecnologias
 
 <p align="center">
-  <img src="./assets/tecnologias.svg" width="100%" alt="HTML5, CSS, JavaScript, Java, Figma, Git, GitHub e VS Code"/>
+  <img src="./assets/tecnologias.svg" width="100%" alt="HTML5, CSS, JavaScript, Java, Python, Node.js, Flask, Figma, Git, GitHub, VS Code e IA"/>
 </p>
 
 **Linguagens:** `HTML` · `CSS` · `JavaScript` · `Java` · `Python`  
@@ -94,16 +94,3 @@ Automação de relatórios de vistoria e de conformidade com **normas regulament
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ElisaMartinsgs/ElisaMartinsgs/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ElisaMartinsgs/ElisaMartinsgs/output/snake.svg"/>
-    <img src="https://raw.githubusercontent.com/ElisaMartinsgs/ElisaMartinsgs/output/snake-dark.svg" width="100%" alt="Cobrinha percorrendo o gráfico de contribuições"/>
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <img src="./assets/rodape.svg" width="100%" alt="Sistema online · continue construindo · continue aprendendo"/>
-</p>
-
-<p align="center"><sub>Projetado e desenvolvido por Elisa Martins · 2026</sub></p>
