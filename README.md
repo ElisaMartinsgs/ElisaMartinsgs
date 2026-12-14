@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Elisa Martins — Análise e Desenvolvimento de Sistemas · Recife, BR"/>
+  <img src="./assets/banner-2.svg" width="100%" alt="Elisa Martins — Análise e Desenvolvimento de Sistemas · Recife, BR"/>
 </p>
 
 <p align="center">
