@@ -42,47 +42,15 @@ Hoje estou aprofundando programação, engenharia de software e criação de pro
 
 ---
 
-## ✦ Projetos em destaque
+## ✦ Projetos
 
-<p align="center">
-  <a href="https://github.com/ElisaMartinsgs/vistoria-inteligente-ia">
-    <img src="./assets/projeto-vistoria-inteligente-ia.svg" width="100%" alt="vistoria-inteligente-ia: automação de relatórios de vistoria com visão computacional, OCR e LLM"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ElisaMartinsgs/mini-restaurante-ElisaMartins"><img src="./assets/projeto-mini-restaurante.svg" width="49%" alt="mini-restaurante"/></a>
-  <a href="https://github.com/ElisaMartinsgs/11-lista-js-1"><img src="./assets/projeto-lista-js.svg" width="49%" alt="11-lista-js-1"/></a>
-</p>
-
-<details>
-<summary><b>✦ vistoria-inteligente-ia</b> · como funciona</summary>
-<br/>
-
-Automação de relatórios de vistoria e de conformidade com **normas regulamentadoras (NR)** em restaurantes.
-
-| Etapa | O que acontece |
-|:--|:--|
-| **Imagem** | Fotos do ambiente são a entrada do sistema |
-| **Visão computacional** | Identifica os elementos relevantes nas imagens |
-| **OCR** | Extrai textos visíveis, como placas e etiquetas |
-| **LLM** | Interpreta as informações e redige o relatório |
-| **Relatório NR** | Gera o documento de vistoria e conformidade |
-
-**Stack:** `Java` · `Visão Computacional` · `OCR` · `LLM`
-
-</details>
-
-<details>
-<summary><b>✦ mini-restaurante</b> e <b>11-lista-js-1</b> · detalhes</summary>
-<br/>
-
-- **mini-restaurante:** página web de restaurante feita do layout à implementação, com `HTML` e `CSS`.
-- **11-lista-js-1:** lista de exercícios de lógica de programação resolvidos em `JavaScript`.
-
-</details>
-
-<sub>Projetos acadêmicos e de estudo, em evolução constante.</sub>
+| Projeto | Sobre | Stack |
+|:--|:--|:--|
+| ★ [**vistoria-inteligente-ia**](https://github.com/ElisaMartinsgs/vistoria-inteligente-ia) | Automação de relatórios de vistoria e de conformidade com normas regulamentadoras (NR) em restaurantes | `Java` `Visão Computacional` `OCR` `LLM` |
+| [**HemoStart**](https://github.com/afws-bit/hemostart) | Rota Vital: sistema web de gestão de banco de sangue que conecta doadores, estoque e hospitais · CESAR School 2026.2, em equipe · [ver online](https://hemostart-rotavital-api.onrender.com/) | `Java` `Spring Boot` `PostgreSQL` `Docker` |
+| [**Trilha Recife**](https://github.com/kelly-melo/TrilhaRecife) | Jogo em que você adivinha o ano de eventos históricos de Recife e Pernambuco · em equipe, como analista de requisitos | `C` `HTML` `CSS` `JavaScript` |
+| [**mini-restaurante**](https://github.com/ElisaMartinsgs/mini-restaurante-ElisaMartins) | Página web de restaurante, do layout à implementação | `HTML` `CSS` |
+| [**11-lista-js-1**](https://github.com/ElisaMartinsgs/11-lista-js-1) | Exercícios de lógica de programação | `JavaScript` |
 
 ---
 
@@ -90,14 +58,6 @@ Automação de relatórios de vistoria e de conformidade com **normas regulament
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ElisaMartinsgs/ElisaMartinsgs/output/commit-stats.svg" width="100%" alt="Estatísticas de commits dos últimos 12 meses"/>
-</p>
-
-<p align="center">
-  <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ElisaMartinsgs/ElisaMartinsgs/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ElisaMartinsgs/ElisaMartinsgs/output/snake.svg"/>
-    <img src="https://raw.githubusercontent.com/ElisaMartinsgs/ElisaMartinsgs/output/snake-dark.svg" width="100%" alt="Cobrinha percorrendo o gráfico de contribuições"/>
-  </picture>
 </p>
 
 ---
