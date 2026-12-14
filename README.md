@@ -44,13 +44,21 @@ Hoje estou aprofundando programação, engenharia de software e criação de pro
 
 ## ✦ Projetos
 
-| Projeto | Sobre | Stack |
-|:--|:--|:--|
-| ★ [**vistoria-inteligente-ia**](https://github.com/ElisaMartinsgs/vistoria-inteligente-ia) | Automação de relatórios de vistoria e de conformidade com normas regulamentadoras (NR) em restaurantes | `Java` `Visão Computacional` `OCR` `LLM` |
-| [**HemoStart**](https://github.com/afws-bit/hemostart) | Rota Vital: sistema web de gestão de banco de sangue que conecta doadores, estoque e hospitais · CESAR School 2026.2, em equipe · [ver online](https://hemostart-rotavital-api.onrender.com/) | `Java` `Spring Boot` `PostgreSQL` `Docker` |
-| [**Trilha Recife**](https://github.com/kelly-melo/TrilhaRecife) | Jogo em que você adivinha o ano de eventos históricos de Recife e Pernambuco · em equipe, como analista de requisitos | `C` `HTML` `CSS` `JavaScript` |
-| [**mini-restaurante**](https://github.com/ElisaMartinsgs/mini-restaurante-ElisaMartins) | Página web de restaurante, do layout à implementação | `HTML` `CSS` |
-| [**11-lista-js-1**](https://github.com/ElisaMartinsgs/11-lista-js-1) | Exercícios de lógica de programação | `JavaScript` |
+<p align="center">
+  <a href="https://github.com/ElisaMartinsgs/vistoria-inteligente-ia"><img src="./assets/card-vistoria.svg" width="100%" alt="vistoria-inteligente-ia: automação de relatórios de vistoria com visão computacional, OCR e LLM"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/afws-bit/hemostart"><img src="./assets/card-hemostart.svg" width="49%" alt="HemoStart: gestão de banco de sangue"/></a>
+  <a href="https://github.com/kelly-melo/TrilhaRecife"><img src="./assets/card-trilha-recife.svg" width="49%" alt="Trilha Recife: jogo sobre a história de Recife"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ElisaMartinsgs/mini-restaurante-ElisaMartins"><img src="./assets/card-mini-restaurante.svg" width="49%" alt="mini-restaurante"/></a>
+  <a href="https://github.com/ElisaMartinsgs/11-lista-js-1"><img src="./assets/card-lista-js.svg" width="49%" alt="11-lista-js-1"/></a>
+</p>
+
+<p align="center"><sub>▸ HemoStart está no ar: <a href="https://hemostart-rotavital-api.onrender.com/">ver online ↗</a></sub></p>
 
 ---
 
